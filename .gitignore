@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & Environment (NEVER COMMIT)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+*secret*
+*token*
+
+# Local Databases & Raw Corporate Files (NEVER COMMIT)
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.pbix
+*.xlsx
+*.xls
+*.xlsb
+*snowflake*cache*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
